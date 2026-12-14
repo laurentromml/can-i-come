@@ -34,7 +34,50 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 #read.on{background:var(--red);border-color:var(--red);color:#fff}
 #count{min-width:9em;text-align:center;font-size:15px}
 @media(prefers-reduced-motion:reduce){.leaf,#book{transition:none}}
+
+#gift{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:24px;transition:opacity .7s}
+#gift.gone{opacity:0;pointer-events:none}
+#gift h2{margin:0;color:var(--red);font-size:clamp(26px,6vw,40px);line-height:1.05;text-align:center}
+#gift p{margin:0;font-size:17px;text-align:center}
+.present{position:relative;width:min(62vw,300px);aspect-ratio:1/1.08;border:0;background:none;padding:0;cursor:pointer;margin-top:40px}
+.present:focus-visible{outline:3px solid var(--red);outline-offset:12px;border-radius:8px}
+.paper{background-color:#d8423a;background-image:radial-gradient(#fffefa 17%,transparent 18%);background-size:30px 30px;border:3px solid #1d1d1d}
+.half{position:absolute;bottom:0;height:76%;width:50%;z-index:2;transition:transform .8s cubic-bezier(.5,0,.3,1) .95s,opacity .6s 1.25s}
+.half.l{left:0;border-right:0}.half.r{right:0;border-left:0}
+.half::before{content:"";position:absolute;left:0;right:0;top:38%;height:15%;background:#f3dc8a;border-block:3px solid #1d1d1d}
+.half.l::after,.half.r::after{content:"";position:absolute;top:0;bottom:0;width:18%;background:#f3dc8a}
+.half.l::after{right:0;border-left:3px solid #1d1d1d}.half.r::after{left:0;border-right:3px solid #1d1d1d}
+.lid{position:absolute;top:10%;left:-5%;width:110%;height:19%;z-index:3;transition:transform .7s cubic-bezier(.3,0,.4,1) .55s,opacity .5s .85s}
+.lid::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:16%;transform:translateX(-50%);background:#f3dc8a;border-inline:3px solid #1d1d1d}
+.bow{position:absolute;top:-6%;left:50%;width:52%;height:20%;transform:translateX(-50%);z-index:4;transition:transform .55s cubic-bezier(.3,0,.4,1) .4s,opacity .4s .7s}
+.bow i{position:absolute;top:10%;width:50%;height:80%;background:#f3dc8a;border:3px solid #1d1d1d;border-radius:50%}
+.bow i:first-child{left:0;transform:rotate(-22deg)}.bow i:nth-child(2){right:0;transform:rotate(22deg)}
+.bow b{position:absolute;left:50%;top:30%;width:24%;height:48%;transform:translateX(-50%);background:#f3dc8a;border:3px solid #1d1d1d;border-radius:30%}
+.tag{position:absolute;right:-16%;top:30%;z-index:5;background:#fffefa;color:#1d1d1d;border:2px solid #1d1d1d;border-radius:4px 14px 14px 4px;padding:6px 12px 6px 16px;font-size:clamp(13px,3.4vw,16px);line-height:1.3;transform:rotate(9deg);transform-origin:left top;text-align:left;transition:transform .6s .5s,opacity .4s .7s}
+.tag::before{content:"";position:absolute;left:5px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;border:2px solid #1d1d1d}
+.inside{position:absolute;left:19%;bottom:3%;width:62%;z-index:1;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;transition:transform .9s cubic-bezier(.3,0,.2,1) 1.15s,opacity .3s .6s}
+.open .present{animation:wig .45s}
+.open .bow{transform:translate(-50%,-190%) rotate(-25deg) scale(1.15);opacity:0}
+.open .lid{transform:translateY(-260%) rotate(-16deg);opacity:0}
+.open .tag{transform:translateY(160%) rotate(60deg);opacity:0}
+.open .half.l{transform:translateX(-130%) rotate(-28deg);opacity:0}
+.open .half.r{transform:translateX(130%) rotate(28deg);opacity:0}
+.open .inside{transform:translateY(-22%) scale(1.45);opacity:1}
+.open p{opacity:0}
+@keyframes wig{25%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}75%{transform:rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.half,.lid,.bow,.tag,.inside{transition:none}.open .present{animation:none}}
 </style></head><body>
+<div id="gift">
+<h2>A present for Patty</h2>
+<button class="present" id="present" aria-label="Open the present">
+<img class="inside" src="pages/v2page01.svg" alt="">
+<span class="half l paper"></span><span class="half r paper"></span>
+<span class="lid paper"></span>
+<span class="bow"><i></i><i></i><b></b></span>
+<span class="tag">To: Patty<br>From: Lauren</span>
+</button>
+<p>Tap the present to open it</p>
+</div>
 <header><h1>Can I Come?</h1><p>A Lauren and Patty Story</p></header>
 <main id="stage" aria-label="Book. Tap the right side to turn forward, the left side to go back."><div id="book"></div></main>
 <nav><button id="prev">&lsaquo; Back</button><span id="count" aria-live="polite"></span><button id="next">Next &rsaquo;</button><button id="read">Read to me</button></nav>
@@ -46,7 +89,7 @@ const src=n=>`pages/v2page${String(n).padStart(2,'0')}.svg`;
 const book=document.getElementById('book'),stage=document.getElementById('stage');
 const prev=document.getElementById('prev'),next=document.getElementById('next'),count=document.getElementById('count'),readBtn=document.getElementById('read');
 let spread=false,leaves=[],cur=0,page=1;
-try{page=Math.min(N,Math.max(1,+localStorage.getItem('cic-page')||1))}catch(e){}
+
 const img=n=>n&&n<=N?`<img src="${src(n)}" alt="Page ${n}">`:'';
 function build(){
   const w=innerWidth,h=innerHeight-document.querySelector("header").offsetHeight-document.querySelector("nav").offsetHeight-24;
@@ -88,7 +131,7 @@ function turn(d){
 }
 prev.onclick=e=>{e.stopPropagation();turn(-1)};
 next.onclick=e=>{e.stopPropagation();turn(1)};
-addEventListener('keydown',e=>{if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)});
+addEventListener('keydown',e=>{if(wrapped)return;if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)});
 let sx=null,sy=0;
 stage.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});
 stage.addEventListener('pointerup',e=>{
@@ -107,6 +150,15 @@ function speak(){
 function stopRead(){try{synth&&synth.cancel()}catch(e){}}
 readBtn.onclick=e=>{e.stopPropagation();reading=!reading;readBtn.classList.toggle('on',reading);readBtn.textContent=reading?'Stop reading':'Read to me';reading?speak():stopRead()};
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,150)});
+let wrapped=true;
+const gift=document.getElementById('gift');
+document.getElementById('present').onclick=()=>{
+  if(!wrapped||gift.classList.contains('open'))return;
+  const quick=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  gift.classList.add('open');
+  setTimeout(()=>{gift.classList.add('gone');wrapped=false;next.focus({preventScroll:true})},quick?200:2150);
+  setTimeout(()=>gift.remove(),quick?900:2900);
+};
 build();
 }
 </script>
