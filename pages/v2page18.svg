@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+<defs><filter id="ol" x="-10%" y="-10%" width="120%" height="120%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="2.4" result="d"/>
+<feFlood flood-color="#1d1d1d"/><feComposite in2="d" operator="in" result="o"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="1400" fill="#fffefa"/>
+<rect x="560" y="160" width="300" height="510" rx="20" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="600" y="230" width="220" height="440" rx="12" fill="#a9cfe0" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="580" y="90" width="260" height="56" rx="6" fill="#ffffff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="710.0" y="127.8" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="28" fill="#1d1d1d" font-weight="bold">BOARDING</text>
+<path d="M640 450 L760 450 M730 420 L760 450 L730 480" fill="none" stroke="#1d1d1d" stroke-width="6" stroke-linecap="round"/>
+<g filter="url(#ol)"><g transform="translate(-297.8 119.6) scale(0.86)"><path d="M628 250 Q620 145 730 142 Q840 145 832 250 Q852 300 838 340 Q858 380 836 420 Q852 456 818 472 Q730 486 642 472 Q608 456 624 420 Q602 380 622 340 Q608 300 628 250 Z" fill="#5a3524"/><path d="M640 300 q-12 30 0 60 q12 30 -2 60" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M822 300 q12 30 0 60 q-12 30 2 60" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M655 330 q-8 25 2 50" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M806 330 q8 25 -2 50" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><rect x="692" y="540" width="32" height="90" rx="14" fill="#3d4a70"/><rect x="712" y="545" width="12" height="80" rx="6" fill="#323e60"/><path d="M684 640 Q684 618 708 618 Q734 618 734 640 Z" fill="#6b4532"/><rect x="684" y="634" width="50" height="8" rx="4" fill="#f4ecdc"/><rect x="738" y="540" width="32" height="90" rx="14" fill="#3d4a70"/><rect x="758" y="545" width="12" height="80" rx="6" fill="#323e60"/><path d="M730 640 Q730 618 754 618 Q780 618 780 640 Z" fill="#6b4532"/><rect x="730" y="634" width="50" height="8" rx="4" fill="#f4ecdc"/><path d="M655 380 Q660 352 700 345 L760 345 Q800 352 805 380 L812 560 Q730 575 648 560 Z" fill="#e8735a"/><path d="M780 350 Q800 356 805 380 L812 560 Q795 565 780 566 Z" fill="#cf5f48"/><rect x="712" y="312" width="36" height="42" fill="#f1c7a8"/><ellipse cx="730" cy="318" rx="20" ry="8" fill="#e2ad8c"/><path d="M708 346 Q730 366 752 346" fill="none" stroke="#cf5f48" stroke-width="8" stroke-linecap="round"/><path d="M688 352 L786 556" stroke="#a7744d" stroke-width="8" stroke-linecap="round"/><path d="M652 405 Q632 470 642 522" fill="none" stroke="#f1c7a8" stroke-width="24" stroke-linecap="round"/><ellipse cx="642" cy="532" rx="15" ry="16" fill="#f1c7a8"/><path d="M808 405 Q828 470 818 522" fill="none" stroke="#f1c7a8" stroke-width="24" stroke-linecap="round"/><rect x="809" y="478" width="28" height="15" rx="4" fill="#1d1d1d"/><ellipse cx="818" cy="532" rx="15" ry="16" fill="#f1c7a8"/><ellipse cx="662" cy="388" rx="28" ry="26" fill="#e8735a"/><ellipse cx="798" cy="388" rx="28" ry="26" fill="#e8735a"/><ellipse cx="808" cy="392" rx="14" ry="20" fill="#cf5f48"/><ellipse cx="730" cy="250" rx="96" ry="92" fill="#f1c7a8"/><path d="M632 285 Q612 150 735 144 Q846 150 830 275 Q822 212 782 192 Q722 196 690 238 Q660 258 646 310 Z" fill="#5a3524"/><path d="M690 168 Q742 150 794 172 Q742 166 694 184 Z" fill="#7a4a32"/><ellipse cx="730" cy="300" rx="40" ry="10" fill="#e2ad8c" opacity="0.5"/><path d="M680 220 L712 234" stroke="#3a2418" stroke-width="6" stroke-linecap="round"/><path d="M748 234 L780 220" stroke="#3a2418" stroke-width="6" stroke-linecap="round"/><ellipse cx="698" cy="255" rx="9" ry="11" fill="#1d1d1d"/><circle cx="701" cy="250" r="3.2" fill="#ffffff"/><ellipse cx="762" cy="255" rx="9" ry="11" fill="#1d1d1d"/><circle cx="765" cy="250" r="3.2" fill="#ffffff"/><ellipse cx="730" cy="280" rx="7" ry="5" fill="#e2ad8c"/><path d="M706 300 Q730 324 754 300" fill="none" stroke="#7d3030" stroke-width="5" stroke-linecap="round"/><ellipse cx="672" cy="292" rx="15" ry="10" fill="#f09a86" opacity="0.5"/><ellipse cx="788" cy="292" rx="15" ry="10" fill="#f09a86" opacity="0.5"/></g></g>
+<path d="M30 670 Q450 678 870 668" fill="none" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="498" y1="695" x2="514" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="736" y1="693" x2="752" y2="683" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="468" y1="695" x2="484" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="392" y1="719" x2="408" y2="709" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="143" y1="699" x2="159" y2="689" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="240" y1="695" x2="256" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="859" y1="695" x2="875" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="546" y1="698" x2="562" y2="688" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="644" y1="699" x2="660" y2="689" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="196" y1="698" x2="212" y2="688" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="386" y1="712" x2="402" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="510" y1="689" x2="526" y2="679" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="599" y1="693" x2="615" y2="683" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="470" y1="690" x2="486" y2="680" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="389" y1="712" x2="405" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="473" y1="711" x2="489" y2="701" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="665" y1="704" x2="681" y2="694" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="576" y1="697" x2="592" y2="687" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="554" y1="712" x2="570" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="139" y1="718" x2="155" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="354" y1="687" x2="370" y2="677" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="180" y1="695" x2="196" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="115" y1="697" x2="131" y2="687" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="392" y1="707" x2="408" y2="697" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="433" y1="718" x2="449" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="587" y1="694" x2="603" y2="684" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="760" y1="709" x2="776" y2="699" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="834" y1="710" x2="850" y2="700" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="832" y1="690" x2="848" y2="680" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="283" y1="719" x2="299" y2="709" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="78" y1="717" x2="94" y2="707" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="788" y1="687" x2="804" y2="677" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="181" y1="717" x2="197" y2="707" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="828" y1="715" x2="844" y2="705" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="640" y1="711" x2="656" y2="701" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="306" y1="682" x2="322" y2="672" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="562" y1="716" x2="578" y2="706" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="819" y1="702" x2="835" y2="692" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="67" y1="689" x2="83" y2="679" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="419" y1="691" x2="435" y2="681" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="82" y1="689" x2="98" y2="679" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="460" y1="687" x2="476" y2="677" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="150" y1="688" x2="166" y2="678" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="87" y1="712" x2="103" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="753" y1="690" x2="769" y2="680" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="567" y1="715" x2="583" y2="705" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="255" y1="695" x2="271" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="765" y1="711" x2="781" y2="701" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="557" y1="712" x2="573" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="518" y1="694" x2="534" y2="684" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="608" y1="712" x2="624" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="104" y1="694" x2="120" y2="684" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="295" y1="716" x2="311" y2="706" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="290" y1="708" x2="306" y2="698" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="408" y1="696" x2="424" y2="686" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="460" y1="716" x2="476" y2="706" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="587" y1="697" x2="603" y2="687" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="180" y1="695" x2="196" y2="685" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="437" y1="707" x2="453" y2="697" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="859" y1="694" x2="875" y2="684" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="80" y="790" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Now what would YOU do if your friend could not fly?</text>
+<text x="80" y="842" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Would you go? Would you board? Would you wave and say bye?</text>
+<text x="80" y="894" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Would you fly away home with an empty seat there?</text>
+<text x="80" y="946" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Would you leave her behind? Would you just not care?</text>
+<text x="80" y="998" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Patty did not.</text>
+<text x="450" y="1350" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="22" fill="#1d1d1d" >18</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+<defs><filter id="ol" x="-10%" y="-10%" width="120%" height="120%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="2.4" result="d"/>
+<feFlood flood-color="#1d1d1d"/><feComposite in2="d" operator="in" result="o"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="1400" fill="#fffefa"/>
+<rect x="555" y="430" width="170" height="170" rx="30" fill="#8f7cc1" filter="url(#ol)"/>
+<g filter="url(#ol)"><g transform="translate(202.0 273.0) scale(0.6)"><path d="M628 250 Q620 145 730 142 Q840 145 832 250 Q852 300 838 340 Q858 380 836 420 Q852 456 818 472 Q730 486 642 472 Q608 456 624 420 Q602 380 622 340 Q608 300 628 250 Z" fill="#5a3524"/><path d="M640 300 q-12 30 0 60 q12 30 -2 60" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M822 300 q12 30 0 60 q-12 30 2 60" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M655 330 q-8 25 2 50" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><path d="M806 330 q8 25 -2 50" fill="none" stroke="#7a4a32" stroke-width="5" stroke-linecap="round"/><rect x="692" y="540" width="32" height="90" rx="14" fill="#3d4a70"/><rect x="712" y="545" width="12" height="80" rx="6" fill="#323e60"/><path d="M684 640 Q684 618 708 618 Q734 618 734 640 Z" fill="#6b4532"/><rect x="684" y="634" width="50" height="8" rx="4" fill="#f4ecdc"/><rect x="738" y="540" width="32" height="90" rx="14" fill="#3d4a70"/><rect x="758" y="545" width="12" height="80" rx="6" fill="#323e60"/><path d="M730 640 Q730 618 754 618 Q780 618 780 640 Z" fill="#6b4532"/><rect x="730" y="634" width="50" height="8" rx="4" fill="#f4ecdc"/><path d="M655 380 Q660 352 700 345 L760 345 Q800 352 805 380 L812 560 Q730 575 648 560 Z" fill="#7fb6dc"/><path d="M780 350 Q800 356 805 380 L812 560 Q795 565 780 566 Z" fill="#679fc6"/><rect x="712" y="312" width="36" height="42" fill="#f1c7a8"/><ellipse cx="730" cy="318" rx="20" ry="8" fill="#e2ad8c"/><path d="M708 346 Q730 366 752 346" fill="none" stroke="#679fc6" stroke-width="8" stroke-linecap="round"/><path d="M688 352 L786 556" stroke="#a7744d" stroke-width="8" stroke-linecap="round"/><path d="M652 405 Q640 480 690 505" fill="none" stroke="#f1c7a8" stroke-width="24" stroke-linecap="round"/><path d="M808 405 Q820 480 770 505" fill="none" stroke="#f1c7a8" stroke-width="24" stroke-linecap="round"/><ellipse cx="662" cy="388" rx="28" ry="26" fill="#7fb6dc"/><ellipse cx="798" cy="388" rx="28" ry="26" fill="#7fb6dc"/><ellipse cx="808" cy="392" rx="14" ry="20" fill="#679fc6"/><ellipse cx="730" cy="250" rx="96" ry="92" fill="#f1c7a8"/><path d="M632 285 Q612 150 735 144 Q846 150 830 275 Q822 212 782 192 Q722 196 690 238 Q660 258 646 310 Z" fill="#5a3524"/><path d="M690 168 Q742 150 794 172 Q742 166 694 184 Z" fill="#7a4a32"/><ellipse cx="730" cy="300" rx="40" ry="10" fill="#e2ad8c" opacity="0.5"/><path d="M680 228 Q697 218 712 228" fill="none" stroke="#3a2418" stroke-width="5" stroke-linecap="round"/><path d="M748 228 Q763 218 780 228" fill="none" stroke="#3a2418" stroke-width="5" stroke-linecap="round"/><ellipse cx="698" cy="262" rx="9" ry="11" fill="#1d1d1d"/><circle cx="701" cy="257" r="3.2" fill="#ffffff"/><ellipse cx="762" cy="262" rx="9" ry="11" fill="#1d1d1d"/><circle cx="765" cy="257" r="3.2" fill="#ffffff"/><ellipse cx="730" cy="280" rx="7" ry="5" fill="#e2ad8c"/><path d="M706 300 Q730 324 754 300" fill="none" stroke="#7d3030" stroke-width="5" stroke-linecap="round"/><ellipse cx="672" cy="292" rx="15" ry="10" fill="#f09a86" opacity="0.5"/><ellipse cx="788" cy="292" rx="15" ry="10" fill="#f09a86" opacity="0.5"/></g></g>
+<path d="M582 573 L590 505 L690 505 L698 573 Z" fill="#a9cfe0" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640" cy="540" r="7" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520 573 L760 573 L760 690 L520 690 Z" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M520 573 L536 560 L776 560 L760 573" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M760 573 L776 560 L776 676 L760 690" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="540" y1="610" x2="740" y2="610" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="640" cy="630" r="5" fill="#1d1d1d"/>
+<line x1="760" y1="510" x2="760" y2="560" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M736 510 L784 510 L774 480 L746 480 Z" fill="#f2c84b" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="70" width="380" height="300" rx="20" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="120" r="24" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="118" r="24" fill="#e8bf62"/><circle cx="100" cy="126" r="17" fill="#f6d2b8"/><path d="M83 120 Q88 100 104 102 Q118 106 117 122 Q108 110 92 116 Z" fill="#e8bf62"/><circle cx="94" cy="126" r="2.2" fill="#1d1d1d"/><circle cx="106" cy="126" r="2.2" fill="#1d1d1d"/><path d="M94 133 Q100 138 106 133" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+<text x="140" y="128" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="22" fill="#1d1d1d" >Heading to Europe soon!</text>
+<line x1="70" y1="170" x2="410" y2="170" stroke="#1d1d1d" stroke-width="1.5"/>
+<circle cx="100" cy="226" r="24" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="224" r="24" fill="#5a3524"/><circle cx="100" cy="232" r="17" fill="#f1c7a8"/><path d="M83 226 Q88 206 104 208 Q118 212 117 228 Q108 216 92 222 Z" fill="#5a3524"/><circle cx="94" cy="232" r="2.2" fill="#1d1d1d"/><circle cx="106" cy="232" r="2.2" fill="#1d1d1d"/><path d="M94 239 Q100 244 106 239" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+<text x="140" y="222" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="22" fill="#1d1d1d" font-weight="bold">Patty</text>
+<rect x="140" y="236" width="150" height="26" rx="13" fill="#fff" stroke="#1d1d1d" stroke-width="1.5"/>
+<text x="215" y="254" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="15" fill="#7d8597" >1 mutual friend</text>
+<rect x="140" y="282" width="110" height="52" rx="18" fill="#dff1f4" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="308" r="7" fill="#1d1d1d"/>
+<circle cx="195" cy="308" r="7" fill="#1d1d1d"/>
+<circle cx="220" cy="308" r="7" fill="#1d1d1d"/>
+<path d="M500 520 Q470 420 434 340" fill="none" stroke="#1d1d1d" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+<text x="560" y="200" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="44" fill="#d8423a" font-weight="bold" font-style="italic">blink!</text>
+<path d="M30 690 Q450 698 870 688" fill="none" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="249" y1="706" x2="265" y2="696" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="377" y1="708" x2="393" y2="698" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="113" y1="717" x2="129" y2="707" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="794" y1="732" x2="810" y2="722" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="672" y1="710" x2="688" y2="700" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="489" y1="713" x2="505" y2="703" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="198" y1="706" x2="214" y2="696" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="232" y1="737" x2="248" y2="727" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="723" y1="733" x2="739" y2="723" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="700" y1="709" x2="716" y2="699" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="308" y1="726" x2="324" y2="716" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="646" y1="734" x2="662" y2="724" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="764" y1="705" x2="780" y2="695" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="545" y1="728" x2="561" y2="718" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="465" y1="709" x2="481" y2="699" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="439" y1="705" x2="455" y2="695" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="808" y1="735" x2="824" y2="725" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="498" y1="713" x2="514" y2="703" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="787" y1="724" x2="803" y2="714" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="766" y1="734" x2="782" y2="724" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="467" y1="718" x2="483" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="539" y1="718" x2="555" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="189" y1="714" x2="205" y2="704" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="710" y1="704" x2="726" y2="694" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="97" y1="726" x2="113" y2="716" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="284" y1="722" x2="300" y2="712" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="437" y1="715" x2="453" y2="705" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="858" y1="709" x2="874" y2="699" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="390" y1="710" x2="406" y2="700" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="566" y1="712" x2="582" y2="702" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="345" y1="730" x2="361" y2="720" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="317" y1="723" x2="333" y2="713" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="783" y1="706" x2="799" y2="696" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="109" y1="711" x2="125" y2="701" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="672" y1="725" x2="688" y2="715" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="250" y1="715" x2="266" y2="705" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="202" y1="719" x2="218" y2="709" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="94" y1="728" x2="110" y2="718" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="777" y1="738" x2="793" y2="728" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="648" y1="738" x2="664" y2="728" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="75" y1="713" x2="91" y2="703" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="833" y1="731" x2="849" y2="721" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="388" y1="738" x2="404" y2="728" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="556" y1="733" x2="572" y2="723" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="295" y1="709" x2="311" y2="699" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="415" y1="707" x2="431" y2="697" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="365" y1="739" x2="381" y2="729" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="325" y1="702" x2="341" y2="692" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="96" y1="708" x2="112" y2="698" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="687" y1="716" x2="703" y2="706" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="292" y1="706" x2="308" y2="696" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="845" y1="718" x2="861" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="226" y1="704" x2="242" y2="694" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="104" y1="708" x2="120" y2="698" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="601" y1="708" x2="617" y2="698" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="93" y1="721" x2="109" y2="711" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="259" y1="740" x2="275" y2="730" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="158" y1="722" x2="174" y2="712" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="679" y1="718" x2="695" y2="708" stroke="#1d1d1d" stroke-width="1.6"/>
+<line x1="850" y1="720" x2="866" y2="710" stroke="#1d1d1d" stroke-width="1.6"/>
+<text x="80" y="790" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >Somebody saw it. A girl. Who was she?</text>
+<text x="80" y="842" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >A Patty! A stranger, as strange as can be!</text>
+<text x="80" y="894" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >They had one friend in common. Just one. Only one.</text>
+<text x="80" y="946" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >And one is not many. But one can be fun.</text>
+<text x="450" y="1350" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="22" fill="#1d1d1d" >3</text>
+</svg>

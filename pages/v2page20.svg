@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+<defs><filter id="ol" x="-10%" y="-10%" width="120%" height="120%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="2.4" result="d"/>
+<feFlood flood-color="#1d1d1d"/><feComposite in2="d" operator="in" result="o"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="1400" fill="#fffefa"/>
+<path d="M160 240 q-36.0 0 -36.0 -26.4 q0 -28.799999999999997 33.6 -26.4 q12.0 -31.2 48.0 -21.599999999999998 q36.0 -14.399999999999999 52.8 16.8 q31.2 2 26.4 31.2 q-2 26.4 -33.6 26.4 Z" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M720 520 q-30 0 -30 -22 q0 -24 28 -22 q10 -26 40 -18 q30 -12 44 14 q26 2 22 26 q-2 22 -28 22 Z" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 600 q-24.0 0 -24.0 -17.6 q0 -19.200000000000003 22.400000000000002 -17.6 q8.0 -20.8 32.0 -14.4 q24.0 -9.600000000000001 35.2 11.200000000000001 q20.8 2 17.6 20.8 q-2 17.6 -22.400000000000002 17.6 Z" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(450 330) scale(3.2)"><path d="M-80 0 Q-80 -22 -40 -22 L60 -22 Q96 -22 100 0 Q96 22 60 22 L-40 22 Q-80 22 -80 0 Z" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-8 -20 L-40 -66 L-18 -66 L28 -20 Z" fill="#a9cfe0" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-8 20 L-40 66 L-18 66 L28 20 Z" fill="#a9cfe0" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-74 -10 L-96 -46 L-78 -46 L-52 -14 Z" fill="#d8423a" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<circle cx="470" cy="318" r="34" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="470" cy="316" r="24" fill="#e8bf62"/><circle cx="470" cy="324" r="17" fill="#f6d2b8"/><path d="M453 318 Q458 298 474 300 Q488 304 487 320 Q478 308 462 314 Z" fill="#e8bf62"/><circle cx="464" cy="324" r="2.2" fill="#1d1d1d"/><circle cx="476" cy="324" r="2.2" fill="#1d1d1d"/><path d="M464 331 Q470 336 476 331" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+<circle cx="560" cy="318" r="34" fill="#fff" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="560" cy="316" r="24" fill="#5a3524"/><circle cx="560" cy="324" r="17" fill="#f1c7a8"/><path d="M543 318 Q548 298 564 300 Q578 304 577 320 Q568 308 552 314 Z" fill="#5a3524"/><circle cx="554" cy="324" r="2.2" fill="#1d1d1d"/><circle cx="566" cy="324" r="2.2" fill="#1d1d1d"/><path d="M554 331 Q560 336 566 331" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+<path d="M497 250 a10 10 0 0 1 18 -6 a10 10 0 0 1 18 6 q0 14 -18 26 q-18 -12 -18 -26 Z" fill="#d8423a" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="790" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >So they flew home together, two seats, side by side.</text>
+<text x="80" y="842" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >That was twelve years ago,</text>
+<text x="80" y="894" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="27" fill="#1d1d1d" >and it’s still quite a ride.</text>
+<text x="450" y="1350" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="22" fill="#1d1d1d" >20</text>
+</svg>
