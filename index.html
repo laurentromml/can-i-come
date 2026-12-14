@@ -13,16 +13,17 @@ header{text-align:center;padding:12px 16px 4px}
 h1{margin:0;font-size:clamp(22px,4vw,34px);line-height:1.05;color:var(--red)}
 header p{margin:2px 0 0;font-style:italic;font-size:15px}
 main{flex:1;display:grid;place-items:center;perspective:2600px;touch-action:pan-y;cursor:pointer;padding:8px}
-#book{position:relative;perspective:2600px;transform-style:preserve-3d;width:calc(var(--pw)*2);height:var(--ph);transition:transform .8s cubic-bezier(.3,.1,.2,1)}
+#book{position:relative;perspective:2600px;width:calc(var(--pw)*2);height:var(--ph);transition:transform .8s cubic-bezier(.3,.1,.2,1)}
 #book.single{width:var(--pw)}
-.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.35,.05,.2,1)}
+.leaf{position:absolute;-webkit-transform-style:preserve-3d;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.35,.05,.2,1)}
 .single .leaf{left:0;width:100%}
 .leaf.turned{transform:rotateY(-180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fffefa;overflow:hidden}
+.face{position:absolute;inset:0;transform:translateZ(0);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fffefa;overflow:hidden}
 .leaf.top .face{box-shadow:0 12px 28px rgba(0,0,0,.22)}
 .face img{width:100%;height:100%;display:block;pointer-events:none}
 .face::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to right,rgba(0,0,0,.14),rgba(0,0,0,0) 7%)}
-.back{transform:rotateY(180deg)}
+.back{transform:rotateY(180deg) translateZ(0)}
+.leaf.far{visibility:hidden}
 .back::after{background:linear-gradient(to left,rgba(0,0,0,.14),rgba(0,0,0,0) 7%)}
 .single .face::after{background:linear-gradient(to right,rgba(0,0,0,.08),rgba(0,0,0,0) 4%)}
 .single .back{background:transparent;box-shadow:none}
@@ -70,7 +71,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 <div id="gift">
 <h2>A present for Patty</h2>
 <button class="present" id="present" aria-label="Open the present">
-<img class="inside" src="pages/v2page01.svg" alt="">
+<img class="inside" src="pages/p01.webp" alt="">
 <span class="half l paper"></span><span class="half r paper"></span>
 <span class="lid paper"></span>
 <span class="bow"><i></i><i></i><b></b></span>
@@ -85,7 +86,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 {
 const WORDS=["Can I Come? A Lauren and Patty Story.", "Lauren was going to Europe. Hooray! She told the whole world on her Facebook one day. She typed it. She posted it. Quick as a wink: “Heading to Europe soon!” Then... blink. Blink.", "Somebody saw it. A girl. Who was she? A Patty! A stranger, as strange as can be! They had one friend in common. Just one. Only one. And one is not many. But one can be fun.", "Now most folks would scroll. Most folks would scroll by. Most folks would not type. Most folks would not try. But Patty was Patty, and Patty was bold, and Patty typed this, which is how it is told: CAN I COME?", "So they met up at Donkey for coffee. One cup. Then two cups. Then three. Then they could not stop. Yup! They liked it. They loved it. They needed it, too. And by the last sip, they both knew what to do. Could Patty come? YES! Pack a bag! Tie a shoe!", "Patty flew into Dublin. She got there first. Then Lauren flew in with her bags fit to burst. And who was there waiting, all ready for fun? It was Katie! Their friend! The mutual one!", "They laughed in the pubs. They laughed in the street. They laughed till they laughed themselves right off their feet. And somewhere in Dublin, mid-giggle, mid-snort, they knew this was not a friendship of the short sort. It was the forever sort.", "The three went to Paris. And what did they find? Two new friends, Ron and Grace, both the very fun kind! Now one, two, three, four, five. Five friends in a line. Five friends is a lot. But five friends is fine.", "Then all five went off to Amsterdam, where they stayed up too late, and they giggled, and there their eyes got so red, and so squinty, so small, they could not see the canals. Not one. Not at all. (They were “tired.” Very tired.) The rest of Amsterdam is blank on purpose. Lauren and Patty asked us to. Very nicely. Twice.", "Then the others went home. Bye, Katie! Bye, Ron! Bye, Grace! Bye-bye-bye! And just like that, they were gone. One night in a small town, and then Lauren and Pat were just two. Only two. Only two, and that’s that.", "In Milan, a man let them sleep on his sofa. He was odd. He was odder. Then odder still. Oof-a! So they looked at each other. They gave a quick nod. And they ran for a train, far away from Mr. Odd.", "And that train went chug-chugging through Florence all day, past hills that were green in a sunshiny way. Two friends pressed their noses to glass, looking out. It was pretty. So pretty. Of that, there’s no doubt.", "In Venice, they had a drink. Then they had two. Then three. Then some more. (Way too many. Who knew?) Then Raul raised a glass with a grin and a dare: “You two could NEVER hike all of Cinque Terre!” “Oh yes, we could!” said Lauren. “We could!” said Pat. They shook on it. Clink! And that, friends, was that.", "Next morning: BONK! BONK! Oh, their heads were so sore! But a bet is a bet. Up they climbed. Up some more. They were hot. They were grumpy. They huffed and they puffed. And they had their first fight. They had both had enough! (Best friends fight sometimes. Then they make up. That’s the stuff.)", "In Rome lived Luigi, a kind sort of guy, who worked at the Vatican. (True! Not a lie!) He had a good couch, and he let them both stay. Not odd! Not a creep! A good couch! Hip hooray!", "Then Prague! There’s a church there that’s made out of bones. And beer. Lots of beer. (We won’t say how much.) That is all we are allowed to say. This page is also blank on purpose.", "Then at last it was time to go home. One last flight. One last gate. One last line. But then... something not right. Lauren’s stuff? It was gone! All her things! Every bit! And the airline said no. She could not fly. That was it.", "Now what would YOU do if your friend could not fly? Would you go? Would you board? Would you wave and say bye? Would you fly away home with an empty seat there? Would you leave her behind? Would you just not care? Patty did not.", "Patty cried. And she cried. Then she cried even more. She cried at the desk. She cried at the door. She cried and she cried, and she asked them once more: CAN SHE COME? And they said yes.", "So they flew home together, two seats, side by side. That was twelve years ago, and it’s still quite a ride.", "Now it’s twelve years later. And here’s what is new: Patty’s a doctor! (Call her Dr. Pat. Thank you.) Lauren still loses her stuff. So does Pat. (They call it “pulling a Lauren.” Imagine that!) When Lauren’s plane’s late, who is there at the curb? Patty! Of course! Every time! (It’s superb.) And this year, Lauren remembered Patty’s birthday. Hooray!", "So, Patty, wherever you’re going next... CAN I COME? The End"];
 const N=WORDS.length;
-const src=n=>`pages/v2page${String(n).padStart(2,'0')}.svg`;
+const src=n=>`pages/p${String(n).padStart(2,'0')}.webp`;
 const book=document.getElementById('book'),stage=document.getElementById('stage');
 const prev=document.getElementById('prev'),next=document.getElementById('next'),count=document.getElementById('count'),readBtn=document.getElementById('read');
 let spread=false,leaves=[],cur=0,page=1;
@@ -108,7 +109,7 @@ function build(){
   show();
   requestAnimationFrame(()=>requestAnimationFrame(()=>leaves.forEach(l=>{l.style.transition=''})));
 }
-function z(){leaves.forEach((l,k)=>{l.style.zIndex=k<cur?k+1:leaves.length-k;l.classList.toggle('top',k===cur||(spread&&k===cur-1))})}
+function z(){leaves.forEach((l,k)=>{l.style.zIndex=k<cur?k+1:leaves.length-k;l.classList.toggle('top',k===cur||(spread&&k===cur-1));l.classList.toggle('far',k<cur-2||k>cur+2)})}
 function show(){
   leaves.forEach((l,k)=>l.classList.toggle('turned',k<cur));
   z();
